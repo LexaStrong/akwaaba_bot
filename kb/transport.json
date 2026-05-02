@@ -1,0 +1,290 @@
+[
+  {
+    "id": "trans_002_taxis_(met",
+    "category": "transport",
+    "title": "Taxis (Metered & Shared)",
+    "body": "The most common urban transport in cities like Accra. Types: Private taxis (you hire the whole car) Shared taxis (pick up multiple passengers along a route) How it works: You negotiate the fare before the trip (unless using ride-hailing apps) Best for: Comfort, short city trips, tourists Downside: Prices can vary depending on negotiation skills",
+    "keywords": [
+      "taxis",
+      "(metered",
+      "&",
+      "shared)",
+      "transport",
+      "travel",
+      "getting around"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "transportation"
+    ],
+    "hours": "Varies",
+    "price_range": "Varies",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "trans_003_ride-haili",
+    "category": "transport",
+    "title": "Ride-Hailing Apps (Uber, Bolt, Yango)",
+    "body": "Modern and increasingly popular across major cities. Examples: Uber, Bolt, Yango How it works: Book via app, fixed price, cash or mobile money payment Best for: Tourists, safe navigation, transparent pricing Advantage: No negotiation stress, GPS tracking Where available: Accra, Kumasi, Takoradi, parts of Tamale",
+    "keywords": [
+      "ride-hailing",
+      "apps",
+      "(uber,",
+      "bolt,",
+      "yango)",
+      "transport",
+      "travel",
+      "getting around"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "transportation"
+    ],
+    "hours": "Varies",
+    "price_range": "Varies",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "trans_004_tro-tros_(",
+    "category": "transport",
+    "title": "Tro-Tros (Minibus Shared Transport)",
+    "body": "The backbone of public transport in Ghana. Small minibuses operating fixed but informal routes Very cheap, very crowded, very local experience Usually no fixed timetable\u2014they leave when full You hear a \u201cmate\u201d shouting destinations from the window Best for: Budget travel, cultural immersion Downside: Confusing for first-time visitors",
+    "keywords": [
+      "tro-tros",
+      "(minibus",
+      "shared",
+      "transport)",
+      "transport",
+      "travel",
+      "getting around"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "transportation"
+    ],
+    "hours": "Varies",
+    "price_range": "Varies",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "trans_005_intercity_",
+    "category": "transport",
+    "title": "Intercity Buses (Long Distance Coaches)",
+    "body": "Used for travel between regions and cities. Companies like VIP, STC, OA Travel & Tours Comfortable seating, AC (sometimes), scheduled departures Routes include Accra \u2192 Kumasi \u2192 Tamale \u2192 Takoradi Best for: Safe long-distance travel Example route hubs: Accra Central Station, Achimota, Circle",
+    "keywords": [
+      "intercity",
+      "buses",
+      "(long",
+      "distance",
+      "coaches)",
+      "transport",
+      "travel",
+      "getting around"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "transportation"
+    ],
+    "hours": "Varies",
+    "price_range": "Varies",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "trans_006_private_ca",
+    "category": "transport",
+    "title": "Private Cars / Car Rentals",
+    "body": "Common for business travelers and tourists. Available from rental companies or hotel services Often comes with driver option More expensive but flexible Best for: Road trips, rural tourism, business mobility",
+    "keywords": [
+      "private",
+      "cars",
+      "/",
+      "car",
+      "rentals",
+      "transport",
+      "travel",
+      "getting around"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "transportation"
+    ],
+    "hours": "Varies",
+    "price_range": "Varies",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "trans_007_okada_(mot",
+    "category": "transport",
+    "title": "Okada (Motorcycle Taxis)",
+    "body": "Fast, informal transport used for short distances. Popular in congested areas and smaller towns Very quick in traffic Riskier than cars, and regulated differently depending on area Best for: Short-distance, traffic-heavy zones",
+    "keywords": [
+      "okada",
+      "(motorcycle",
+      "taxis)",
+      "transport",
+      "travel",
+      "getting around"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "transportation"
+    ],
+    "hours": "Varies",
+    "price_range": "Varies",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "trans_008_boats_&_fe",
+    "category": "transport",
+    "title": "Boats & Ferries",
+    "body": "Used where water transport is necessary. Volta Lake transport in places like Lake Volta Fishing communities and island access routes Small ferries and passenger boats operate locally Best for: Island communities and lake transport",
+    "keywords": [
+      "boats",
+      "&",
+      "ferries",
+      "transport",
+      "travel",
+      "getting around"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "transportation"
+    ],
+    "hours": "Varies",
+    "price_range": "Varies",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "trans_009_domestic_f",
+    "category": "transport",
+    "title": "Domestic Flights",
+    "body": "Fastest way to travel between distant cities. Airports include Kotoka International Airport in Accra Domestic routes: Accra \u2194 Kumasi \u2194 Tamale \u2194 Takoradi Airlines include Africa World Airlines, Passion Air Best for: Business travel, saving time",
+    "keywords": [
+      "domestic",
+      "flights",
+      "transport",
+      "travel",
+      "getting around"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "transportation"
+    ],
+    "hours": "Varies",
+    "price_range": "Varies",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "trans_010_walking_(p",
+    "category": "transport",
+    "title": "Walking (Pedestrian Travel)",
+    "body": "Very common in local neighborhoods and markets. Used for short distances Often combined with taxis or tro-tros Markets like Makola are best explored on foot",
+    "keywords": [
+      "walking",
+      "(pedestrian",
+      "travel)",
+      "transport",
+      "travel",
+      "getting around"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "transportation"
+    ],
+    "hours": "Varies",
+    "price_range": "Varies",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "trans_011_bicycles_(",
+    "category": "transport",
+    "title": "Bicycles (Limited Urban Use)",
+    "body": "Not widely used in major cities but present in: Rural areas University campuses Some eco-tourism zones Best for: Rural exploration, fitness, short quiet routes",
+    "keywords": [
+      "bicycles",
+      "(limited",
+      "urban",
+      "use)",
+      "transport",
+      "travel",
+      "getting around"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "transportation"
+    ],
+    "hours": "Varies",
+    "price_range": "Varies",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  }
+]

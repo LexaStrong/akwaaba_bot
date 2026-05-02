@@ -1,0 +1,603 @@
+[
+  {
+    "id": "food_001_jollof_ric",
+    "category": "food",
+    "title": "Jollof Rice",
+    "body": "A rich, tomato-based rice dish cooked slowly with spices and meat or fish. Smoky, slightly spicy, and deeply satisfying\u2014Ghana\u2019s pride. Note: Both are known for authentic West African flavors and well-seasoned rice dishes",
+    "keywords": [
+      "jollof",
+      "rice",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Buka Restaurant",
+      "Asanka Local"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_002_waakye",
+    "category": "food",
+    "title": "Waakye",
+    "body": "Rice and beans cooked together, served with a mix of sides like spaghetti, egg, fish, and pepper sauce. A true Ghanaian breakfast culture. Note: Chop bars often rotate daily menus with staples like waakye",
+    "keywords": [
+      "waakye",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Local International Chop Bar",
+      "Asanka Restaurant"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_003_fufu_with_",
+    "category": "food",
+    "title": "Fufu with Soup",
+    "body": "Soft, stretchy dough made from cassava and plantain, eaten with soups like light soup or groundnut soup. Swallowed, not chewed. Note: A must-try cultural experience, often paired with goat or chicken soup",
+    "keywords": [
+      "fufu",
+      "with",
+      "soup",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Buka Restaurant",
+      "Asanka Avenue Restaurant"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_004_banku_with",
+    "category": "food",
+    "title": "Banku with Tilapia",
+    "body": "Slightly sour fermented dough served with grilled tilapia and spicy pepper sauce. A coastal favorite. Note: Commonly served fresh with chili and onions",
+    "keywords": [
+      "banku",
+      "with",
+      "tilapia",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Local",
+      "Asanka Restaurant"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_005_kenkey_wit",
+    "category": "food",
+    "title": "Kenkey with Fish",
+    "body": "Fermented corn dumpling wrapped and steamed, served with fried fish and hot pepper. Tangy and filling. Note: A staple street + local restaurant dish",
+    "keywords": [
+      "kenkey",
+      "with",
+      "fish",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Local International Chop Bar"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_006_groundnut_",
+    "category": "food",
+    "title": "Groundnut Soup",
+    "body": "A creamy peanut-based soup with meat or fish. Rich, nutty, and comforting.",
+    "keywords": [
+      "groundnut",
+      "soup",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Buka Restaurant",
+      "Asanka Avenue Restaurant"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_007_fried_yam_",
+    "category": "food",
+    "title": "Fried Yam & Chichinga",
+    "body": "Crispy fried yam paired with spicy grilled meat skewers. Ghana\u2019s version of fast food. Note: Also widely available from roadside vendors",
+    "keywords": [
+      "fried",
+      "yam",
+      "&",
+      "chichinga",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Local"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_008_kelewele",
+    "category": "food",
+    "title": "Kelewele",
+    "body": "Spicy fried plantains seasoned with ginger, garlic, and chili. Sweet + spicy street snack. Note: Also best from night street vendors",
+    "keywords": [
+      "kelewele",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Buka Restaurant"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_009_ghana-styl",
+    "category": "food",
+    "title": "Ghana-Style Fried Rice",
+    "body": "Local adaptation of fried rice with vegetables, eggs, and meat. Familiar but uniquely Ghanaian.",
+    "keywords": [
+      "ghana-style",
+      "fried",
+      "rice",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Avenue Restaurant"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_010_shawarma",
+    "category": "food",
+    "title": "Shawarma",
+    "body": "Middle Eastern-inspired wrap that has become a Ghanaian street favorite\u2014especially at night.",
+    "keywords": [
+      "shawarma",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Ghana"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_011_plain_rice",
+    "category": "food",
+    "title": "Plain Rice & Stew",
+    "body": "Simple white rice served with rich tomato stew and fried meat or fish. Everyday comfort food.",
+    "keywords": [
+      "plain",
+      "rice",
+      "&",
+      "stew",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Local"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_012_red_red",
+    "category": "food",
+    "title": "Red Red",
+    "body": "Beans cooked in palm oil served with fried plantains. Sweet meets savory. Note: One of their standout dishes",
+    "keywords": [
+      "red",
+      "red",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Local"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_013_tuo_zaafi_",
+    "category": "food",
+    "title": "Tuo Zaafi (TZ)",
+    "body": "A Northern Ghana dish made from maize flour, served with light soup or green soup.",
+    "keywords": [
+      "tuo",
+      "zaafi",
+      "(tz)",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Buka Restaurant"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_014_light_soup",
+    "category": "food",
+    "title": "Light Soup with Goat Meat",
+    "body": "A spicy, tomato-based broth often paired with fufu. Light in texture but strong in flavor.",
+    "keywords": [
+      "light",
+      "soup",
+      "with",
+      "goat",
+      "meat",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Buka Restaurant",
+      "Asanka Local International Chop Bar"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_015_palm_nut_s",
+    "category": "food",
+    "title": "Palm Nut Soup",
+    "body": "A thick, rich soup made from palm fruit extract. Deep, earthy, and aromatic.",
+    "keywords": [
+      "palm",
+      "nut",
+      "soup",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Avenue Restaurant"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_016_ampesi",
+    "category": "food",
+    "title": "Ampesi",
+    "body": "Boiled yam or plantain served with kontomire (cocoyam leaf stew) or garden egg stew.",
+    "keywords": [
+      "ampesi",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Restaurant"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_017_yam_balls",
+    "category": "food",
+    "title": "Yam Balls",
+    "body": "Mashed yam shaped into balls and fried\u2014crispy outside, soft inside.",
+    "keywords": [
+      "yam",
+      "balls",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Local"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_018_suya_/_chi",
+    "category": "food",
+    "title": "Suya / Chichinga",
+    "body": "Spicy grilled meat skewers coated in peanut spice mix. Smoky and bold.",
+    "keywords": [
+      "suya",
+      "/",
+      "chichinga",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Street vendors across Osu, Labadi, and East Legon"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_019_bread_&_te",
+    "category": "food",
+    "title": "Bread & Tea (Breakfast Style)",
+    "body": "Simple breakfast of bread with tea, omelette, or spreads. Note: Also available in caf\u00e9s across the city",
+    "keywords": [
+      "bread",
+      "&",
+      "tea",
+      "(breakfast",
+      "style)",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Asanka Avenue Restaurant"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  },
+  {
+    "id": "food_020_hausa_koko",
+    "category": "food",
+    "title": "Hausa Koko & Koose",
+    "body": "Spicy millet porridge served with fried bean cakes. A classic street breakfast.",
+    "keywords": [
+      "hausa",
+      "koko",
+      "&",
+      "koose",
+      "food",
+      "dish",
+      "local",
+      "eat"
+    ],
+    "region": [
+      "Early morning street vendors in areas like Kaneshie and Madina"
+    ],
+    "tags": [
+      "food",
+      "local_cuisine"
+    ],
+    "hours": "Varies",
+    "price_range": "GHS 40-150",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.8
+  }
+]

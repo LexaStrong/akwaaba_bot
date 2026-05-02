@@ -1,0 +1,614 @@
+[
+  {
+    "id": "hotel_002_kempinski_",
+    "category": "hotel",
+    "title": "Kempinski Hotel Gold Coast City Accra",
+    "body": "Ghana\u2019s most iconic 5-star hotel. Massive rooms, luxury spa, and top-tier conference facilities\u2014often used by diplomats and global executives.",
+    "keywords": [
+      "kempinski",
+      "hotel",
+      "gold",
+      "coast",
+      "city",
+      "accra",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "024 243 6000",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.7
+  },
+  {
+    "id": "hotel_003_m\u00f6venpick_",
+    "category": "hotel",
+    "title": "M\u00f6venpick Ambassador Hotel Accra",
+    "body": "A modern 5-star hotel in the city center with large gardens and a resort-like feel despite being in downtown Accra.",
+    "keywords": [
+      "m\u00f6venpick",
+      "ambassador",
+      "hotel",
+      "accra",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "030 261 1000",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.6
+  },
+  {
+    "id": "hotel_004_labadi_bea",
+    "category": "hotel",
+    "title": "Labadi Beach Hotel",
+    "body": "Beachfront luxury with private access to the Atlantic Ocean\u2014perfect mix of relaxation and city life.",
+    "keywords": [
+      "labadi",
+      "beach",
+      "hotel",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_005_accra_marr",
+    "category": "hotel",
+    "title": "Accra Marriott Hotel",
+    "body": "Premium international-standard hotel near the airport. Ideal for business travelers and short stays.",
+    "keywords": [
+      "accra",
+      "marriott",
+      "hotel",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "030 273 8000",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_006_tang_palac",
+    "category": "hotel",
+    "title": "Tang Palace Hotel",
+    "body": "Elegant and quiet, known for excellent Asian cuisine and executive-level comfort.",
+    "keywords": [
+      "tang",
+      "palace",
+      "hotel",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "030 278 8886",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_007_la_palm_ro",
+    "category": "hotel",
+    "title": "La Palm Royal Beach Hotel",
+    "body": "Large beachfront resort-style hotel with entertainment, pools, and conference spaces.",
+    "keywords": [
+      "la",
+      "palm",
+      "royal",
+      "beach",
+      "hotel",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "030 221 5111",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.3
+  },
+  {
+    "id": "hotel_008_alisa_hote",
+    "category": "hotel",
+    "title": "Alisa Hotel North Ridge",
+    "body": "Reliable mid-to-upscale hotel popular with business travelers and long stays.",
+    "keywords": [
+      "alisa",
+      "hotel",
+      "north",
+      "ridge",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "030 221 4233",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_009_the_africa",
+    "category": "hotel",
+    "title": "The African Regent",
+    "body": "Boutique luxury with strong Ghanaian cultural design influence\u2014great for tourists wanting local aesthetics.",
+    "keywords": [
+      "the",
+      "african",
+      "regent",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "030 276 5181",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.3
+  },
+  {
+    "id": "hotel_010_best_weste",
+    "category": "hotel",
+    "title": "Best Western Premier Accra Airport Hotel",
+    "body": "Affordable luxury close to the airport with consistent international service standards.",
+    "keywords": [
+      "best",
+      "western",
+      "premier",
+      "accra",
+      "airport",
+      "hotel",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "030 221 6570",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.3
+  },
+  {
+    "id": "hotel_011_accra_city",
+    "category": "hotel",
+    "title": "Accra City Hotel",
+    "body": "Centrally located, budget-friendly, and ideal for business and quick access to government districts.",
+    "keywords": [
+      "accra",
+      "city",
+      "hotel",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "030 263 3863",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.3
+  },
+  {
+    "id": "hotel_012_coconut_gr",
+    "category": "hotel",
+    "title": "Coconut Grove Beach Resort",
+    "body": "Classic beachfront resort near Cape Coast castles\u2014perfect for history + beach combo.",
+    "keywords": [
+      "coconut",
+      "grove",
+      "beach",
+      "resort",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "elmina"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_013_lemon_beac",
+    "category": "hotel",
+    "title": "Lemon Beach Resort",
+    "body": "Modern beachfront resort with stylish design and strong tourist appeal.",
+    "keywords": [
+      "lemon",
+      "beach",
+      "resort",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "cape_coast"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_014_charlestin",
+    "category": "hotel",
+    "title": "Charlestina Beach Resort",
+    "body": "Relaxed coastal retreat with great ocean views and laid-back vibes.",
+    "keywords": [
+      "charlestina",
+      "beach",
+      "resort",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "cape_coast"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_015_ridge_roya",
+    "category": "hotel",
+    "title": "Ridge Royal Hotel",
+    "body": "Located in Cape Coast\u2014quiet, upscale, and great for exploring historical landmarks.",
+    "keywords": [
+      "ridge",
+      "royal",
+      "hotel",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "031 200 3222",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.3
+  },
+  {
+    "id": "hotel_016_aqua_safar",
+    "category": "hotel",
+    "title": "Aqua Safari Resort",
+    "body": "Luxury riverside/beach resort offering water sports, jet skiing, and relaxation.",
+    "keywords": [
+      "aqua",
+      "safari",
+      "resort",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "ada"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_017_the_royal_",
+    "category": "hotel",
+    "title": "The Royal Senchi",
+    "body": "One of Ghana\u2019s most beautiful resorts\u2014set along the Volta River with serene views and premium villas.",
+    "keywords": [
+      "the",
+      "royal",
+      "senchi",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "akosombo"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_018_golden_tul",
+    "category": "hotel",
+    "title": "Golden Tulip Kumasi City",
+    "body": "Top hotel in Kumasi\u2014great for exploring Ashanti culture.",
+    "keywords": [
+      "golden",
+      "tulip",
+      "kumasi",
+      "city",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "kumasi"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_019_macoba_lux",
+    "category": "hotel",
+    "title": "Macoba Luxury Apartments",
+    "body": "Modern serviced apartments offering comfort and privacy for longer stays in Kumasi.",
+    "keywords": [
+      "macoba",
+      "luxury",
+      "apartments",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "accra"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "050 203 0225",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.7
+  },
+  {
+    "id": "hotel_020_jeyads_lod",
+    "category": "hotel",
+    "title": "Jeyads Lodge",
+    "body": "One of the best hotels in Northern Ghana\u2014comfortable, clean, and ideal for safaris or northern tours.",
+    "keywords": [
+      "jeyads",
+      "lodge",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "tamale"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  },
+  {
+    "id": "hotel_021_best_weste",
+    "category": "hotel",
+    "title": "Best Western Atlantic Hotel",
+    "body": "Top coastal business/leisure hotel in the Western Region, combining ocean views with modern amenities.",
+    "keywords": [
+      "best",
+      "western",
+      "atlantic",
+      "hotel",
+      "hotel",
+      "stay",
+      "accommodation"
+    ],
+    "region": [
+      "takoradi"
+    ],
+    "tags": [
+      "hotel",
+      "accommodation"
+    ],
+    "hours": "24 hours",
+    "price_range": "Premium",
+    "phone": "",
+    "verified": true,
+    "location": {
+      "lat": 5.556,
+      "lng": -0.196
+    },
+    "rating": 4.5
+  }
+]

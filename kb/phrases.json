@@ -1,0 +1,24 @@
+[
+  {
+    "id": "phrase_akwaaba_001",
+    "category": "phrases",
+    "title": "Akwaaba",
+    "body": "'Akwaaba' means 'Welcome' in Twi. You will hear this everywhere! The standard reply is 'Medaase' (Meh-daa-seh), which means 'Thank you'.",
+    "keywords": ["akwaaba", "welcome", "twi", "reply", "how to say welcome"],
+    "region": ["all"],
+    "tags": ["language", "essential"],
+    "verified": true,
+    "updated_at": "2026-01-01"
+  },
+  {
+    "id": "phrase_eti_sen_002",
+    "category": "phrases",
+    "title": "Eti sen? (How are you?)",
+    "body": "'Eti sen?' (Eh-tee-sen) translates to 'How are you?' or 'What's up?'. The correct response is 'Eye' (Eh-yeh), meaning 'It is good' or 'I am fine'.",
+    "keywords": ["how are you", "eti sen", "eye", "greeting", "twi", "language"],
+    "region": ["all"],
+    "tags": ["language", "essential"],
+    "verified": true,
+    "updated_at": "2026-01-01"
+  }
+]
